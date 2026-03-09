@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+	<link rel="stylesheet" type="text/css" href="Style.CSS">
+
+
+</head>
+<body>
+	<h1>Présentation de la formation Master</h1>
+	<h2>Présentation de la formation MELS </h2>
+<div>
+	<p class="spécial">Le parcours MELS, créé en 2002, est la première formation spécialisée dans l’organisation d’événements sportifs. Il a pour vocation de transformer la passion sportive de ses étudiants en levier pour leur insertion professionnelle dans le domaine de l’événementiel sportif, dont le dynamisme s’est encore renforcé dans le sillage des Jeux Olympiques et paralympiques de 2024. Depuis plus de deux décennies, ce cursus permet aux étudiants d’acquérir des compétences clés pour répondre aux défis du secteur, tout en s’adaptant à ses évolutions  : professionnalisation accrue, transformation numérique et médiatisation croissante des évènements, et essor des enjeux liés à la responsabilité sociale et environnementale…</p>
+</div>
+
+	<h2>Présentation de la formation MOS</h2>
+<div>
+	<p>Créé en 2020, le parcours MOS forme des professionnels capables de gérer et transformer les organisations sportives. Il s’inscrit dans un contexte marqué par l’évolution rapide du secteur : complexification de la gouvernance des structures sportives, digitalisation des services, montée en puissance de la responsabilité sociétale des organisations et diversification des pratiques sportives. S’appuyant sur une approche multidisciplinaire, il propose une spécialisation sur la thématique de l’entrepreneuriat via des enseignements dédiés à la création d’entreprise.</p>
+</div>
+
+	<h2>Présentation de l'université Paris Nanterre </h2>
+<div>
+	<p>L’Université Paris Nanterre, avec près de 35 000 étudiantes et étudiants et 41 unités de recherche, est une institution de recherche et de formation majeure en Ile-de-France. Elle est l’université des Hauts-de-Seine, riche de son histoire, de ses valeurs et de son rayonnement national et international.
+
+Université pluridisciplinaire, son offre de formation et ses activités de recherche couvrent le large éventail des sciences humaines et sociales, des lettres et des langues, des sciences juridiques, économiques et de gestion, de la technologie, de la culture et des arts, des sciences de l’information et de la communication, des sciences pour l’ingénieur et des sciences et techniques des activités physiques et sportives. Dans tous ces domaines, depuis sa création, l’Université Paris Nanterre a défendu l’innovation, en recherche et en pédagogie, et a tenu à jouer un rôle social : de promotion sociale de ses étudiantes et étudiants et de regard critique, au sens noble du terme, sur la société et ses évolutions.</p>
+</div>
+
+
+
+</body>
+</html>
