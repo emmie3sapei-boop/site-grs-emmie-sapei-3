@@ -1,0 +1,33 @@
+body{
+background-color: pink;
+}
+
+p
+{
+color: violet;
+background-color: white;
+size: 2em;
+}
+
+h1
+{
+color: darkblue;
+}
+
+h2
+{
+color: blanchedalmond;
+}
+
+.special
+{
+background-color: lightpink;
+}
+div
+{
+background-color: blanchedalmond;
+border: 4px white solid;
+border-radius: 35px;
+width: 75%;
+height: 150px;
+}
